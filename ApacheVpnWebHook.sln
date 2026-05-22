@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApacheVpnWebHook.Api", "src\ApacheVpnWebHook.Api\ApacheVpnWebHook.Api.csproj", "{829200A3-2A1A-4999-BA78-376E6CA425D0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E6598BA3-2231-4661-BCFB-0CE4FA29858B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApacheVpnWebHook.Domain", "src\ApacheVpnWebHook.Domain\ApacheVpnWebHook.Domain.csproj", "{0AB27FB3-7B7D-4893-92B8-0F7044E3A9D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApacheVpnWebHook.Application", "src\ApacheVpnWebHook.Application\ApacheVpnWebHook.Application.csproj", "{CE78B46F-BC9A-4CF8-A2F4-FF1782FE8F99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApacheVpnWebHook.Infrastructure", "src\ApacheVpnWebHook.Infrastructure\ApacheVpnWebHook.Infrastructure.csproj", "{07825C9D-EF4D-4B86-8D2E-01B58D8220B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApacheVpnWebHook.Persistence", "src\ApacheVpnWebHook.Persistence\ApacheVpnWebHook.Persistence.csproj", "{77C05F08-1127-4B90-A547-38C826DF16C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{829200A3-2A1A-4999-BA78-376E6CA425D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{829200A3-2A1A-4999-BA78-376E6CA425D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{829200A3-2A1A-4999-BA78-376E6CA425D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{829200A3-2A1A-4999-BA78-376E6CA425D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AB27FB3-7B7D-4893-92B8-0F7044E3A9D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AB27FB3-7B7D-4893-92B8-0F7044E3A9D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AB27FB3-7B7D-4893-92B8-0F7044E3A9D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AB27FB3-7B7D-4893-92B8-0F7044E3A9D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE78B46F-BC9A-4CF8-A2F4-FF1782FE8F99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE78B46F-BC9A-4CF8-A2F4-FF1782FE8F99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE78B46F-BC9A-4CF8-A2F4-FF1782FE8F99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE78B46F-BC9A-4CF8-A2F4-FF1782FE8F99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07825C9D-EF4D-4B86-8D2E-01B58D8220B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07825C9D-EF4D-4B86-8D2E-01B58D8220B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07825C9D-EF4D-4B86-8D2E-01B58D8220B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07825C9D-EF4D-4B86-8D2E-01B58D8220B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77C05F08-1127-4B90-A547-38C826DF16C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77C05F08-1127-4B90-A547-38C826DF16C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77C05F08-1127-4B90-A547-38C826DF16C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77C05F08-1127-4B90-A547-38C826DF16C4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{829200A3-2A1A-4999-BA78-376E6CA425D0} = {E6598BA3-2231-4661-BCFB-0CE4FA29858B}
+		{0AB27FB3-7B7D-4893-92B8-0F7044E3A9D4} = {E6598BA3-2231-4661-BCFB-0CE4FA29858B}
+		{CE78B46F-BC9A-4CF8-A2F4-FF1782FE8F99} = {E6598BA3-2231-4661-BCFB-0CE4FA29858B}
+		{07825C9D-EF4D-4B86-8D2E-01B58D8220B3} = {E6598BA3-2231-4661-BCFB-0CE4FA29858B}
+		{77C05F08-1127-4B90-A547-38C826DF16C4} = {E6598BA3-2231-4661-BCFB-0CE4FA29858B}
+	EndGlobalSection
+EndGlobal
